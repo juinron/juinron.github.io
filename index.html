@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ng Juin Ron | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "on-primary": "#f7f7ff",
+          "on-tertiary": "#e2fff9",
+          "primary-dim": "#4a5268",
+          "surface-variant": "#d9e4ea",
+          "on-surface": "#2a3439",
+          "outline-variant": "#a9b4b9",
+          "inverse-surface": "#0b0f10",
+          "secondary-fixed": "#d5e3fd",
+          "surface-dim": "#cfdce3",
+          "on-background": "#2a3439",
+          "inverse-primary": "#dae2fd",
+          "secondary-fixed-dim": "#c7d5ee",
+          "on-error": "#fff7f6",
+          "surface-container-high": "#e1e9ee",
+          "on-secondary": "#f8f8ff",
+          "surface-container-lowest": "#ffffff",
+          "surface-container": "#e8eff3",
+          "primary-fixed": "#dae2fd",
+          "on-error-container": "#752121",
+          "on-secondary-fixed-variant": "#4e5c71",
+          "on-primary-fixed-variant": "#535b71",
+          "secondary": "#526075",
+          "tertiary-fixed-dim": "#83efe1",
+          "tertiary-container": "#91feef",
+          "surface-tint": "#565e74",
+          "on-tertiary-fixed-variant": "#006d64",
+          "surface-bright": "#f7f9fb",
+          "secondary-dim": "#465469",
+          "surface": "#f7f9fb",
+          "surface-container-highest": "#d9e4ea",
+          "on-primary-fixed": "#373f54",
+          "background": "#f7f9fb",
+          "tertiary-fixed": "#91feef",
+          "on-secondary-container": "#455367",
+          "on-tertiary-container": "#006259",
+          "primary": "#565e74",
+          "on-tertiary-fixed": "#004e47",
+          "secondary-container": "#d5e3fd",
+          "tertiary": "#006b62",
+          "primary-container": "#dae2fd",
+          "inverse-on-surface": "#9a9d9f",
+          "outline": "#717c82",
+          "error-container": "#fe8983",
+          "on-surface-variant": "#566166",
+          "on-secondary-fixed": "#324054",
+          "primary-fixed-dim": "#ccd4ee",
+          "error-dim": "#4e0309",
+          "surface-container-low": "#f0f4f7",
+          "tertiary-dim": "#005e56",
+          "error": "#9f403d",
+          "on-primary-container": "#4a5167"
+        },
+        borderRadius: {
+          DEFAULT: "0.125rem",
+          lg: "0.25rem",
+          xl: "0.5rem",
+          full: "0.75rem"
+        },
+        fontFamily: {
+          headline: ["Manrope"],
+          body: ["Inter"],
+          label: ["Inter"]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+</style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-tertiary/20">
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f7f9fb]/80 backdrop-blur-xl shadow-sm shadow-slate-200/50">
+  <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+    <div class="text-xl font-extrabold tracking-tighter text-[#2a3439] font-['Manrope']">
+      Ng Juin Ron
+    </div>
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-sm uppercase font-semibold tracking-tight font-['Manrope'] text-[#006b62] border-b-2 border-[#006b62] pb-1 transition-all duration-300" href="#about">About</a>
+      <a class="text-sm uppercase font-semibold tracking-tight font-['Manrope'] text-[#566166] hover:text-[#006b62] transition-all duration-300" href="#experience">Experience</a>
+      <a class="text-sm uppercase font-semibold tracking-tight font-['Manrope'] text-[#566166] hover:text-[#006b62] transition-all duration-300" href="#projects">Projects</a>
+      <a class="text-sm uppercase font-semibold tracking-tight font-['Manrope'] text-[#566166] hover:text-[#006b62] transition-all duration-300" href="#contact">Contact</a>
+    </div>
+    <a href="resume.pdf" class="bg-primary text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm tracking-tight scale-95 active:scale-90 transition-transform">
+      Resume
+    </a>
+  </div>
+</nav>
+
+<main class="pt-20">
+
+<!-- Hero Section -->
+<section class="min-h-[819px] flex items-center px-8" id="about">
+  <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-8">
+      <span class="label-md uppercase tracking-[0.2em] text-tertiary font-semibold mb-4 block">Singapore Based</span>
+      <h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-[-0.04em] text-on-surface leading-[0.9] mb-8">
+        Ng Juin Ron
+      </h1>
+      <p class="text-2xl md:text-3xl font-body text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+        Software engineer with production experience in full-stack web and algorithmic trading. Bridging <span class="text-on-surface font-semibold">Computer Science</span> and <span class="text-on-surface font-semibold">Statistics</span> at NUS.
+      </p>
+      <div class="flex items-center gap-6">
+        <div class="w-12 h-[1px] bg-outline-variant/30"></div>
+        <p class="text-sm uppercase tracking-widest text-outline">NUS Undergraduate</p>
+      </div>
+    </div>
+    <div class="lg:col-span-4 flex justify-end">
+      <div class="relative group">
+        <div class="absolute -inset-4 bg-surface-container-high rounded-xl -z-10 group-hover:bg-tertiary/5 transition-colors duration-500"></div>
+        <!-- Replace profile.jpg with your own photo in this folder -->
+        <img alt="Ng Juin Ron" class="w-64 h-80 object-cover rounded-xl grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl" src="profile.jpg" onerror="this.style.display='none'"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<section class="py-32 bg-surface-container-low" id="experience">
+  <div class="max-w-7xl mx-auto px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+      <div class="lg:col-span-4">
+        <h2 class="text-4xl font-headline font-bold text-on-surface mb-4">Professional Path</h2>
+        <p class="text-on-surface-variant max-w-xs">Shipping production features in live consumer products, from backend integrations to UI/UX polish.</p>
+      </div>
+      <div class="lg:col-span-8">
+        <div class="relative border-l-2 border-outline-variant/30 pl-12 py-4">
+          <div class="mb-16 relative">
+            <div class="absolute -left-[54px] top-1 w-4 h-4 rounded-full bg-tertiary shadow-[0_0_0_8px_rgba(0,107,98,0.1)]"></div>
+            <span class="label-md text-tertiary font-bold mb-2 block tracking-widest">MAR 2025 — JUN 2025</span>
+            <h3 class="text-2xl font-headline font-bold text-on-surface mb-1">Sonzai Labs</h3>
+            <p class="text-outline font-semibold mb-6 uppercase tracking-tight text-sm italic">Software Engineer Intern</p>
+            <ul class="space-y-4 max-w-2xl">
+              <li class="flex gap-4">
+                <span class="material-symbols-outlined text-tertiary text-lg">check_circle</span>
+                <p class="text-on-surface-variant">Integrated a third-party crypto wallet API into Telemafia, a live Telegram-based multiplayer game, enabling end-to-end in-game purchases and reducing checkout friction for users.</p>
+              </li>
+              <li class="flex gap-4">
+                <span class="material-symbols-outlined text-tertiary text-lg">check_circle</span>
+                <p class="text-on-surface-variant">Delivered UI/UX improvements and gameplay features in React and TypeScript — optimistic UI updates, frontend/backend input validation via webhooks — following branch-based Git workflows with code reviews.</p>
+              </li>
+              <li class="flex gap-4">
+                <span class="material-symbols-outlined text-tertiary text-lg">check_circle</span>
+                <p class="text-on-surface-variant">Identified and resolved critical pre-launch bugs during beta testing, improving game stability ahead of public release.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education & Skills -->
+<section class="py-32">
+  <div class="max-w-7xl mx-auto px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+      <!-- Education Card -->
+      <div class="lg:col-span-2 bg-surface-container-lowest p-10 rounded-xl shadow-sm">
+        <div class="flex items-center gap-4 mb-10">
+          <span class="material-symbols-outlined text-3xl text-primary">school</span>
+          <h2 class="text-3xl font-headline font-bold text-on-surface">Education</h2>
+        </div>
+        <div class="space-y-12">
+          <div class="flex flex-col md:flex-row gap-6">
+            <div class="w-16 h-16 bg-surface-container rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-on-surface-variant">account_balance</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-on-surface">National University of Singapore</h3>
+              <p class="text-tertiary font-semibold mb-2">B.Comp in Computer Science, 2nd Major in Statistics</p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-surface-container px-3 py-1 rounded-full text-xs font-bold text-on-surface-variant">Aug 2025 — May 2029</span>
+                <span class="bg-surface-container px-3 py-1 rounded-full text-xs font-bold text-on-surface-variant">GPA 4.20 / 5.00</span>
+              </div>
+              <p class="text-sm text-on-surface-variant leading-relaxed">Relevant coursework: Programming Methodology (JavaScript &amp; Java), Data Structures and Algorithms, Statistical Computing (R, Linear Regression), Statistical Programming (Python, Data Analysis).</p>
+            </div>
+          </div>
+          <div class="flex flex-col md:flex-row gap-6">
+            <div class="w-16 h-16 bg-surface-container rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-on-surface-variant">history_edu</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-on-surface">Dunman High School (Integrated Programme)</h3>
+              <p class="text-outline text-sm font-semibold">Jan 2017 — Dec 2022 · GCE A-Levels, 87.5 Rank Points, 4 H2 Distinctions (Physics, Chemistry, Mathematics, Economics)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Card -->
+      <div class="bg-primary text-on-primary p-10 rounded-xl">
+        <h2 class="text-3xl font-headline font-bold mb-8">Skillset</h2>
+        <div class="space-y-8">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-primary-fixed mb-4">Languages</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">Python</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">Java</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">TypeScript</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">R</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">SQL</span>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-widest text-primary-fixed mb-4">Frontend</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">React</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">HTML</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">CSS</span>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-widest text-primary-fixed mb-4">Cloud &amp; Tools</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">Cloudflare Pages/Workers</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">AWS EC2</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">Git</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">REST APIs</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">Webhooks</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">pandas</span>
+              <span class="px-3 py-1 bg-white/10 rounded-lg text-xs font-medium">NumPy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section class="py-32 bg-surface-bright" id="projects">
+  <div class="max-w-7xl mx-auto px-8">
+    <div class="flex justify-between items-end mb-16">
+      <div>
+        <span class="label-md text-tertiary font-bold tracking-widest mb-4 block">SELECTED WORK</span>
+        <h2 class="text-5xl font-headline font-extrabold text-on-surface">Experimental Lab</h2>
+      </div>
+      <div class="hidden md:block">
+        <span class="text-outline text-sm">Case Studies / 2025</span>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 gap-12">
+
+      <!-- JuinStreet -->
+      <div class="group grid grid-cols-1 lg:grid-cols-2 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+        <div class="relative overflow-hidden bg-on-surface">
+          <img alt="JuinStreet trading bot" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlwn9euWTSpwpjFNatnX0FDAIQCux43wVqVuAGXt72LOuyEO1jvfA4DszHVA6St5dOK0FrWagop-uvutMNOBKgfl2xG8ASf9NXADV0x-Qugz2upBIbLB3Ua4GVYF6OEc725pF4xympgYpVHgwaULQccB6AFuS3d0eDCqp_20xPMAcTrdQzXWwM3yDYWuthKoMPgBsS__h9ByZGImm97VUt8N3FdJC6HYdWVg8-7PvaKy7vj5gTRIVRFofDzc-0bf_pLmJRJAr9RBTq"/>
+          <div class="absolute inset-0 bg-on-surface/10"></div>
+          <div class="absolute top-6 left-6">
+            <span class="bg-tertiary text-on-tertiary px-4 py-1 rounded-full text-xs font-bold tracking-widest">TOP 10 / 110 — IMC QUANT HACKATHON</span>
+          </div>
+        </div>
+        <div class="p-12 flex flex-col justify-center">
+          <p class="text-tertiary label-md font-bold mb-4">ALGORITHMIC TRADING</p>
+          <h3 class="text-4xl font-headline font-bold text-on-surface mb-6">JuinStreet — Algorithmic Trading Bot</h3>
+          <p class="text-on-surface-variant text-lg leading-relaxed mb-6">
+            An autonomous crypto trading bot in Python deployed on AWS EC2, using a mean-reversion strategy (Bollinger Bands + RSI Z-score) across 8 pairs including BTC, ETH, and SOL.
+          </p>
+          <p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+            Multi-layer risk management — ATR-based stop-losses, a circuit breaker, and a max-drawdown halt — paired with spread-aware limit order execution to minimise transaction costs.
+          </p>
+          <div class="flex flex-wrap gap-3 mb-10">
+            <span class="px-4 py-1.5 border border-outline-variant/30 rounded-full text-sm font-semibold text-secondary">Python</span>
+            <span class="px-4 py-1.5 border border-outline-variant/30 rounded-full text-sm font-semibold text-secondary">AWS EC2</span>
+            <span class="px-4 py-1.5 border border-outline-variant/30 rounded-full text-sm font-semibold text-secondary">NumPy</span>
+            <span class="px-4 py-1.5 border border-outline-variant/30 rounded-full text-sm font-semibold text-secondary">pandas</span>
+          </div>
+          <a class="inline-flex items-center gap-2 text-on-surface font-bold text-sm uppercase tracking-widest group-hover:gap-4 transition-all" href="https://github.com/juinron/juin-street-bot" target="_blank" rel="noopener">
+            View on GitHub <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Awards Section -->
+<section class="py-32">
+  <div class="max-w-3xl mx-auto px-8 text-center">
+    <span class="material-symbols-outlined text-4xl text-tertiary mb-6">military_tech</span>
+    <h2 class="text-4xl font-headline font-bold text-on-surface mb-12">Honors &amp; Activities</h2>
+    <div class="space-y-8 text-left">
+      <div class="flex justify-between items-center py-6 border-b border-outline-variant/10">
+        <div>
+          <h4 class="text-xl font-bold text-on-surface">East Zone A*STAR Science Fair — Silver Medal</h4>
+          <p class="text-on-surface-variant text-sm">Recognised for independent science research</p>
+        </div>
+        <span class="text-outline text-xs font-bold tracking-widest">2019</span>
+      </div>
+      <div class="flex justify-between items-center py-6 border-b border-outline-variant/10">
+        <div>
+          <h4 class="text-xl font-bold text-on-surface">Youth Science Conference — Silver Award</h4>
+          <p class="text-on-surface-variant text-sm">Research presentation and peer review</p>
+        </div>
+        <span class="text-outline text-xs font-bold tracking-widest">2019</span>
+      </div>
+      <div class="flex justify-between items-center py-6 border-b border-outline-variant/10">
+        <div>
+          <h4 class="text-xl font-bold text-on-surface">Edusave Scholarship &amp; Certificate of Academic Achievement</h4>
+          <p class="text-on-surface-variant text-sm">Awarded for sustained academic performance</p>
+        </div>
+        <span class="text-outline text-xs font-bold tracking-widest">2019 — 2020</span>
+      </div>
+      <div class="flex justify-between items-center py-6">
+        <div>
+          <h4 class="text-xl font-bold text-on-surface">Head, RC4Tea</h4>
+          <p class="text-on-surface-variant text-sm">Student leadership at NUS Residential College 4</p>
+        </div>
+        <span class="text-outline text-xs font-bold tracking-widest">NUS RC4</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="py-32 bg-surface-container-high" id="contact">
+  <div class="max-w-7xl mx-auto px-8 text-center">
+    <h2 class="text-6xl md:text-8xl font-headline font-extrabold text-on-surface mb-8 tracking-tighter">Let's build something precise.</h2>
+    <p class="text-xl text-on-surface-variant mb-12 max-w-xl mx-auto">Open to internship opportunities in Software Engineering, Data Science, and Quantitative Finance.</p>
+    <a class="inline-block bg-on-surface text-surface py-5 px-12 rounded-full font-headline font-bold text-lg hover:bg-tertiary transition-colors" href="mailto:juinron04@gmail.com">
+      Get in touch
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-12 bg-[#f0f4f7]">
+  <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+    <div class="font-['Inter'] text-xs tracking-widest uppercase text-[#526075]">
+      © 2026 Ng Juin Ron
+    </div>
+    <div class="flex gap-8">
+      <a class="font-['Inter'] text-xs tracking-widest uppercase text-[#717c82] hover:text-[#006b62] underline decoration-2 underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="mailto:juinron04@gmail.com">Email</a>
+      <a class="font-['Inter'] text-xs tracking-widest uppercase text-[#717c82] hover:text-[#006b62] underline decoration-2 underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="https://github.com/juinron" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
